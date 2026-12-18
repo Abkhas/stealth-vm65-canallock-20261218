@@ -150,6 +150,8 @@ def cover():
     d.rounded_rectangle([300, 486, 724, 524], 10, fill=(28, 42, 66), outline=(255, 215, 94), width=3)
     text(d, (512, 493), "NEAR MISS — hull broke her sight · wary cools 76% → 16% in 6s",
          18, (255, 215, 94), "ma")
+    chip(d, 36, 392, "NEXT: slip 2.6s seen 16% · wait seen 0%", 16, fill=(255, 248, 225))
+    text(d, (300, 522), "lapping water masks your steps", 15, TEAL, "ma", stroke=2, sf=PAPER)
     signs_row(d, 530); scale_strip(d, 600)
     return im
 
